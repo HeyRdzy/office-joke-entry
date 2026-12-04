@@ -41,7 +41,7 @@
   memakan semua 47 menit; beat 3/reversal — manajer menuntut output dari
   waktu berpikir yang baru saja ia habisi (menciptakan masalah lalu
   menyalahkan korban atas akibatnya).
-- Commit revisi: (dicatat setelah commit; lihat git log).
+- Commit revisi: 9c1d6975dc994005e69fe688e2b7bd70908408d7 (pushed ke main).
 
 ## Notes
 
