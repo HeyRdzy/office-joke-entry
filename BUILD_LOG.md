@@ -43,6 +43,48 @@
   menyalahkan korban atas akibatnya).
 - Commit revisi: 9c1d6975dc994005e69fe688e2b7bd70908408d7 (pushed ke main).
 
+## Revisi #2 — premis baru total (4 Des 2026, sebelum deadline 09:40 WIB)
+
+- Dua juri independen sepakat: v1 SKIP 17/25, v2 SKIP 16/25, duel 0/3.
+  Premis "manajer + waktu pribadi" (commute) SUDAH HABIS — beat ke-3 v2
+  hanya eskalasi ironi berlapis, bukan reversal, dan punchline "no ideas"
+  abstrak tanpa citra. Yang dibutuhkan premis BARU, bukan variasi premis lama.
+- Tiga kandidat premis-baru (masing-masing ≤120 karakter, punchline konkret
+  di kata-kata terakhir, tanpa manajer+waktu pribadi / printer / Monday /
+  "meeting bisa jadi email"):
+
+  1. (a) FLIP, 94 karakter — "Security caught me carrying a monitor to my
+     car; he asked if I had a spare HDMI cable for his." Flip: penjaga yang
+     seharusnya menghukum malah jadi komplotan (pola office2). Lemah: 94
+     karakter di bawah band pemenang 95–120, dan komplotannya berskala kecil
+     (minta kabel, bukan bergabung kabur seperti "need two").
+  2. (b) TABRAKAN, 105 karakter — "I proposed to my girlfriend in the break
+     room; HR replied, 'Please file it under Q3 personal milestones.'"
+     Tabrakan: lamaran romantis vs birokrasi HR; punchline frasa korporat
+     yang dikutip. Lemah: mekanismenya tidak langsung — kenapa HR membalas
+     lamaran? Pembaca harus mengisi celah (email ke HR?) yang tidak ada di
+     line; dan "Q3 personal milestones" kalah konkret dibanding benda/aksi.
+  3. (b) TABRAKAN (+ flip), 104 karakter — "Our fire drill coincided with my
+     performance review; my manager gave me 'needs improvement' for running."
+     Tabrakan: darurat keselamatan (fire drill) vs rating HR yang banal.
+     Flip di saat yang sama: melakukan hal yang BENAR (lari saat kebakaran)
+     justru dihukum. Punchline "'needs improvement'" adalah artefak korporat
+     konkret yang dikutip, mendarat di kata-kata terakhir, dengan citra
+     absurd yang langsung terbayang.
+
+- PILIHAN: kandidat 3. Alasan: paling universal (semua orang pernah fire
+  drill DAN performance review), mekanik paling tajam (tabrakan dua dunia
+  + flip sekaligus), punchline paling konkret (rating yang dikutip, bukan
+  keluhan abstrak), dan dua beat yang ketat tanpa celah logika — tidak ada
+  yang perlu diisi pembaca. 104 karakter, di band pemenang 95–120.
+- Joke baru (verbatim, 104 karakter):
+
+> Our fire drill coincided with my performance review; my manager gave me 'needs improvement' for running.
+
+- Verified: `node main.ts` writes `/output/entry.txt` (104 bytes, sha256
+  6d1da038c84f23ea48a09433b2813a4ea1bd0c4a4937f3480bca291c250ecdf1),
+  byte-identical across repeated runs, single line.
+
 ## Notes
 
 - No bundle / check / submit run by this builder (coordinator's job).
