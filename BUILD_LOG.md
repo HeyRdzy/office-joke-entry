@@ -1,0 +1,31 @@
+# Build log — office-joke-entry (One-Line Office Joke Laugh-Off)
+
+- Competition: u-pucuys-one-line-office-joke-laugh-off-6a6d93c1 ($2, deadline 2026-12-04T02:40Z / 4 Des 09:40 WIB)
+- Repo: https://github.com/HeyRdzy/office-joke-entry
+- Commit: 4df8518b61b712c0a3baf37cf8ed035421ad897a
+- Anchor (first tool result): `makefun anchor 84876ad709a955c5f077fe05ed5316f100b76c84 round 34514108`
+
+## Joke (verbatim, 106 characters)
+
+> My commute is 47 minutes; my manager calls it 'free thinking time' and schedules calls for all 47 of them.
+
+- Character count: 106 (gate: 1–200; winners' range 95–105, this is 1 over office3's 105 — same band)
+- Verified: `node main.ts` writes `/output/entry.txt` (106 bytes, sha256 ae9a2e69d0b81a9ede232c2096dfcd1c8f674701c765be0c7f132955e6883f6f), byte-identical across repeated runs.
+
+## Why it is two-beat
+
+- **Beat 1 (setup, concrete + number):** a 47-minute commute, reframed by the manager as "free thinking time" — a specific office artifact (commute + call schedule) with a number, the kind of rebrand every open-plan worker has heard.
+- **Beat 2 (reversal, payoff in the final words):** the manager schedules calls for *all 47 of them*. The "free" time is not free — the number 47 comes back and closes the trap in the last four words.
+- Fresh twist: no printer, no Monday, no "this meeting could have been an email". The joke is about a manager + commute, both at the centre of the brief's criterion 1.
+
+## Mock judge score
+
+- TIDAK ADA — mock judge is done by the coordinator after this build (per brief). Not run by the builder.
+
+## Notes
+
+- No bundle / check / submit run by this builder (coordinator's job).
+- No claim code written anywhere.
+- LICENSE: MIT (created by `makefun init`, SPDX header).
+- `.makefun/owner.json`: wallet EJA1a3tN5Y34cWMxf1yxnVCtxyLxHHUpAxDbWNAueRgz.
+- Repo About: homepage https://make.fun/bounty/u-pucuys-one-line-office-joke-laugh-off-6a6d93c1, topics makefun, joke, office, one-liner, visibility PUBLIC.
